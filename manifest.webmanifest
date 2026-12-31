@@ -1,0 +1,2 @@
+{ "name": "Comece hoje (nome provisório)", "short_name": "Comece hoje", "lang": "pt-BR", "description": "Treino, alimentação, água, mente e sono para quem quer começar a viver bem.", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#0E100D", "theme_color": "#0E100D",
+  "icons": [{ "src": "icones/192.png", "sizes": "192x192", "type": "image/png" }, { "src": "icones/512.png", "sizes": "512x512", "type": "image/png" }, { "src": "icones/512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }] }
